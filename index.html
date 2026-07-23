@@ -3,71 +3,148 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="robots" content="noindex" />
+  <meta name="description" content="Privacy policy for Focusling, a Pomodoro focus timer by EBA Studios. No account, no analytics, everything stored on your device." />
+  <meta name="theme-color" content="#FBF6EF" />
   <title>Focusling Privacy Policy</title>
   <style>
     :root {
-      --bg: #0f1117;
-      --card: #161a23;
-      --text: #e7eaf0;
-      --muted: #9aa4b6;
-      --accent: #6c5ce7;
-      --border: #232936;
+      --paper:  #FBF6EF;
+      --ink:    #201A16;
+      --muted:  #6B5D54;
+      --rule:   #E4D8C9;
+      --accent: #C2410C;
+      --accent-soft: #FDEDE2;
+      --chip:   #F3E8DA;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper:  #16100C;
+        --ink:    #F3E9DF;
+        --muted:  #A9968A;
+        --rule:   #33261D;
+        --accent: #FF7A45;
+        --accent-soft: #3A2317;
+        --chip:   #241710;
+      }
     }
     * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
     body {
       margin: 0;
-      background: var(--bg);
-      color: var(--text);
+      background: var(--paper);
+      color: var(--ink);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.65;
+      font-size: 17px;
+      line-height: 1.7;
     }
-    .wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
-    header { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
-    .badge {
-      width: 40px; height: 40px; border-radius: 12px;
-      background: linear-gradient(135deg, #6c5ce7, #23c4c9);
-      display: inline-block;
+    .wrap { max-width: 680px; margin: 0 auto; padding: 0 24px 80px; }
+
+    .masthead { padding: 44px 0 0; }
+    .wordmark {
+      font-size: 0.82rem; font-weight: 700;
+      letter-spacing: 0.22em; text-transform: uppercase;
+      color: var(--accent);
     }
-    h1 { font-size: 1.7rem; margin: 18px 0 4px; }
-    h2 { font-size: 1.15rem; margin: 30px 0 8px; }
-    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 8px; }
-    .card {
-      background: var(--card); border: 1px solid var(--border);
-      border-radius: 16px; padding: 22px 24px; margin-top: 22px;
+    .wordmark a { color: inherit; border-bottom: none; }
+    .rule { height: 3px; background: var(--accent); width: 44px; margin-top: 10px; }
+
+    h1 {
+      font-family: Iowan Old Style, Palatino, "Palatino Linotype", Georgia, serif;
+      font-weight: 600;
+      font-size: clamp(1.85rem, 5.4vw, 2.5rem);
+      line-height: 1.15; letter-spacing: -0.02em;
+      margin: 30px 0 0;
     }
-    a { color: #8ab4ff; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin: 10px 0 0; }
+
+    /* Plain-language summary, marked by an accent bar rather than a tinted box. */
+    .summary {
+      border-left: 3px solid var(--accent);
+      padding: 2px 0 2px 20px; margin: 34px 0 0;
+    }
+    .summary h2 {
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.16em;
+      text-transform: uppercase; color: var(--muted); margin: 0 0 8px;
+    }
+    .summary ul { margin: 0; padding-left: 18px; }
+    .summary li { margin-bottom: 5px; }
+    .summary li:last-child { margin-bottom: 0; }
+
+    .intro { margin: 30px 0 0; }
+
+    /* Hanging numbers in the margin: reads like a document, not a card stack. */
+    section { border-top: 1px solid var(--rule); padding: 26px 0 4px; margin-top: 34px; }
+    section + section { margin-top: 0; }
+    section h2 {
+      font-family: Iowan Old Style, Palatino, "Palatino Linotype", Georgia, serif;
+      font-size: 1.3rem; font-weight: 600; letter-spacing: -0.01em;
+      margin: 0; position: relative;
+    }
+    section h2 .num {
+      color: var(--accent); font-weight: 700;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.78rem; letter-spacing: 0.08em;
+      display: block; margin-bottom: 6px;
+    }
+    p { margin: 12px 0; }
     ul { padding-left: 20px; }
-    footer { color: var(--muted); font-size: 0.85rem; margin-top: 40px; text-align: center; }
-    code { background: #0b0d12; padding: 1px 6px; border-radius: 6px; }
+    li { margin-bottom: 4px; }
+    a { color: var(--accent); text-decoration: none; border-bottom: 2px solid var(--accent-soft); }
+    a:hover { border-bottom-color: var(--accent); }
+    .path {
+      background: var(--chip); border-radius: 5px;
+      padding: 1px 7px; font-size: 0.92em; white-space: nowrap;
+      font-weight: 600;
+    }
+    footer {
+      margin-top: 56px; padding-top: 20px;
+      border-top: 1px solid var(--rule);
+      color: var(--muted); font-size: 0.86rem;
+      display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    }
+    footer a { border-bottom: none; }
+
+    @media (min-width: 720px) {
+      section h2 .num { position: absolute; left: -62px; top: 0.55em; margin: 0; }
+    }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <header>
-      <span class="badge"></span>
-      <div>
-        <strong>EBA Studios</strong>
-      </div>
-    </header>
+    <div class="masthead">
+      <div class="wordmark"><a href="https://eba-studios.github.io/">EBA Studios</a></div>
+      <div class="rule"></div>
+    </div>
 
     <h1>Privacy Policy for Focusling</h1>
-    <p class="meta">Last updated: 5 July 2026</p>
+    <p class="meta">Last updated: 23 July 2026</p>
 
-    <p>This Privacy Policy explains how the Focusling mobile application
-      (&quot;the app&quot;, &quot;we&quot;, &quot;us&quot;) handles information.
-      Focusling is a gamified Pomodoro focus timer with a virtual pet.</p>
+    <div class="summary">
+      <h2>The short version</h2>
+      <ul>
+        <li>No account, no sign-up. We never ask for your name, email or contacts.</li>
+        <li>Your pet, progress and settings stay on your device.</li>
+        <li>The only data leaving your device is what Google AdMob needs to show ads.</li>
+        <li>Uninstalling the app permanently removes everything it stored.</li>
+      </ul>
+    </div>
 
-    <div class="card">
-      <h2>Data stored on your device</h2>
-      <p>Your pet&#39;s stats, level, coins, purchased cosmetics and settings are
+    <p class="intro">This Privacy Policy explains how the Focusling mobile
+      application (&quot;the app&quot;, &quot;we&quot;, &quot;us&quot;) handles
+      information. Focusling is a gamified Pomodoro focus timer with a virtual pet.</p>
+
+    <section>
+      <h2><span class="num">01</span>Data stored on your device</h2>
+      <p>Your pet&#39;s stats, level, nectar, purchased cosmetics and settings are
         stored locally on your device. This information is not transmitted to us
         and never leaves your device except through your own device backup, if you
         have Android backup enabled.</p>
       <p>Focusling does not require an account, and we do not ask for your name,
         email, phone number or contacts.</p>
+    </section>
 
-      <h2>Advertising</h2>
+    <section>
+      <h2><span class="num">02</span>Advertising</h2>
       <p>Focusling shows ads through Google AdMob (Google Ireland Limited /
         Google LLC). To serve ads, the Google Mobile Ads SDK may collect and
         process:</p>
@@ -79,41 +156,59 @@
       </ul>
       <p>Google uses this data to deliver and measure ads and, where you consent,
         to personalize them. For details, see
-        <a href="https://policies.google.com/technologies/partner-sites">
-          policies.google.com/technologies/partner-sites</a>.</p>
+        <a href="https://policies.google.com/technologies/partner-sites">Google&#39;s
+        partner sites policy</a>.</p>
+      <p>Focusling includes an optional one-time purchase that removes ads. It is
+        processed by Google Play, and we never see your payment details.</p>
+    </section>
 
-      <h2>Your consent choices (EEA, UK and Switzerland)</h2>
-      <p>Where required by law, we present a consent form (via Google&#39;s User
-        Messaging Platform) the first time you open the app, letting you accept or
-        decline personalized ads. You can change your choice at any time from the
-        &quot;Privacy choices&quot; option inside the app (Pet shop screen menu).</p>
+    <section>
+      <h2><span class="num">03</span>Your consent choices</h2>
+      <p>Where required by law (EEA, UK and Switzerland), we present a consent
+        form via Google&#39;s User Messaging Platform the first time you open the
+        app, letting you accept or decline personalized ads. You can change your
+        choice at any time from <span class="path">Settings &gt; Privacy choices</span>,
+        reached with the gear icon on the home screen.</p>
       <p>To limit ad tracking system-wide, you can also reset or delete your
-        Advertising ID under Settings &gt; Privacy &gt; Ads.</p>
+        Advertising ID under <span class="path">Settings &gt; Privacy &gt; Ads</span>
+        on your device.</p>
+    </section>
 
-      <h2>Children</h2>
+    <section>
+      <h2><span class="num">04</span>Children</h2>
       <p>Focusling is intended for a general audience and is not directed at
-        children under 13. We request only non-personalized-safe, general-audience
-        ad content.</p>
+        children under 13. We request only general-audience ad content.</p>
+    </section>
 
-      <h2>Data retention and deletion</h2>
+    <section>
+      <h2><span class="num">05</span>Data retention and deletion</h2>
       <p>On-device data remains until you clear the app&#39;s data or uninstall the
         app, which permanently removes it. For data processed by Google for
         advertising, you can use Google&#39;s controls linked above, or contact us
         and we will assist.</p>
+    </section>
 
-      <h2>Security</h2>
+    <section>
+      <h2><span class="num">06</span>Security</h2>
       <p>Data transmitted for ad serving is encrypted in transit (HTTPS).</p>
+    </section>
 
-      <h2>Changes</h2>
+    <section>
+      <h2><span class="num">07</span>Changes</h2>
       <p>We may update this policy. Material changes will be reflected by the
         &quot;Last updated&quot; date above.</p>
+    </section>
 
-      <h2>Contact</h2>
-      <p>Questions about this policy:
-        <a href="mailto:eba.studios.support@gmail.com">eba.studios.support@gmail.com</a></p>
-    </div>
+    <section>
+      <h2><span class="num">08</span>Contact</h2>
+      <p>Questions about this policy go to
+        <a href="mailto:eba.studios.support@gmail.com">eba.studios.support@gmail.com</a>.</p>
+    </section>
 
-    <footer>&copy; EBA Studios</footer>
+    <footer>
+      <span>&copy; EBA Studios</span>
+      <a href="https://eba-studios.github.io/">eba-studios.github.io</a>
+    </footer>
   </div>
 </body>
 </html>
